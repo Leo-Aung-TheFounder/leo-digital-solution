@@ -44,7 +44,7 @@ export function LandingPage() {
       <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${isScrolled ? "bg-white/90 backdrop-blur-md py-4 shadow-sm" : "bg-transparent py-6"}`}>
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
           <div className="flex items-center gap-3 relative z-50">
-            <img src="/__mockup/images/logo-transparent.png" alt="LEO Digital Solution" className="h-10 w-auto" />
+            <img src="/__mockup/images/logo.png" alt="LEO Digital Solution" className="h-10 w-auto" />
             <span className="font-['Syne'] font-bold text-xl tracking-tight uppercase">Leo Digital Solution</span>
           </div>
 
@@ -188,9 +188,9 @@ export function LandingPage() {
             ].map((name, i) => (
               <div
                 key={i}
-                className="shrink-0 flex items-center justify-center px-10 py-4 cursor-default"
+                className="shrink-0 flex items-center justify-center px-10 py-4 opacity-40 hover:opacity-90 transition-all duration-300 cursor-default"
               >
-                <span className="font-['Syne'] font-extrabold text-2xl md:text-3xl tracking-tight text-black uppercase whitespace-nowrap">
+                <span className="font-['Syne'] font-extrabold text-2xl md:text-3xl tracking-tight text-zinc-800 uppercase whitespace-nowrap">
                   {name}
                 </span>
               </div>
