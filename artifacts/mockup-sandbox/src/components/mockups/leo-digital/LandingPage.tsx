@@ -394,13 +394,13 @@ export function LandingPage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-black text-zinc-500 py-12 border-t border-zinc-900">
+      <footer className="bg-white text-zinc-500 py-12 border-t border-zinc-200">
         <div className="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-4">
-            <img src="/__mockup/images/logo-transparent.png" alt="LEO" className="h-8 w-auto grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
-            <span className="font-['Syne'] font-bold text-white uppercase tracking-wider">Leo Digital Solution</span>
+            <img src="/__mockup/images/logo.png" alt="LEO" className="h-10 w-auto" />
+            <span className="font-['Syne'] font-bold text-black uppercase tracking-wider">Leo Digital Solution</span>
           </div>
-          <div className="text-sm">
+          <div className="text-sm text-zinc-600">
             © 2025 Leo Digital Solution.
           </div>
         </div>
