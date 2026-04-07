@@ -164,6 +164,48 @@ export function LandingPage() {
         </motion.div>
       </section>
 
+      {/* Partners Section */}
+      <section id="partners" className="py-20 bg-white border-y border-zinc-100 overflow-hidden">
+        <div className="container mx-auto px-6 lg:px-12 mb-12">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="flex items-center gap-4 text-xs font-bold uppercase tracking-widest text-zinc-400"
+          >
+            <span className="w-8 h-[1px] bg-zinc-300" />
+            Trusted By Leading Companies
+            <span className="w-8 h-[1px] bg-zinc-300" />
+          </motion.div>
+        </div>
+
+        {/* Infinite scrolling marquee */}
+        <div className="relative flex overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
+          <motion.div
+            animate={{ x: ["0%", "-50%"] }}
+            transition={{ repeat: Infinity, duration: 28, ease: "linear" }}
+            className="flex shrink-0 gap-16 items-center pr-16"
+          >
+            {[
+              "Google", "Microsoft", "Amazon", "Shopify", "Stripe",
+              "Figma", "Notion", "Vercel", "Atlassian", "HubSpot",
+              "Google", "Microsoft", "Amazon", "Shopify", "Stripe",
+              "Figma", "Notion", "Vercel", "Atlassian", "HubSpot",
+            ].map((name, i) => (
+              <div
+                key={i}
+                className="shrink-0 flex items-center justify-center px-8 py-4 grayscale opacity-40 hover:opacity-80 hover:grayscale-0 transition-all duration-300 cursor-default"
+              >
+                <span className="font-['Syne'] font-extrabold text-xl md:text-2xl tracking-tight text-zinc-800 uppercase whitespace-nowrap">
+                  {name}
+                </span>
+              </div>
+            ))}
+          </motion.div>
+        </div>
+      </section>
+
       {/* Services Section */}
       <section id="expertise" className="py-32 bg-zinc-50 relative">
         <div className="container mx-auto px-6 lg:px-12">
