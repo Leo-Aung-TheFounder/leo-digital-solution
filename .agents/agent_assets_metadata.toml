@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "cLXNVO4OBeogBrKFt3Cp9"
+uri = "file://artifacts/mockup-sandbox/public/images/hero-bg.png"
+type = "image"
+title = "Abstract tech hero background"
+
+[[generated]]
+id = "dleECLQkoxsRijSR9OlPV"
+uri = "file://artifacts/mockup-sandbox/public/images/portfolio-1.png"
+type = "image"
+title = "Portfolio item mobile app"
+
+[[generated]]
+id = "9K1DnA5u71n0SETPWSJZd"
+uri = "file://artifacts/mockup-sandbox/public/images/portfolio-2.png"
+type = "image"
+title = "Portfolio item ecommerce site"
+
+[[generated]]
+id = "rzNSzC-U7vO57ytznWDvU"
+uri = "file://artifacts/mockup-sandbox/public/images/portfolio-3.png"
+type = "image"
+title = "Portfolio item dashboard"
