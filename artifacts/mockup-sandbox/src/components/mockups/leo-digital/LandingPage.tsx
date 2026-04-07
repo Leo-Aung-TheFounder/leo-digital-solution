@@ -44,7 +44,7 @@ export function LandingPage() {
       <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${isScrolled ? "bg-white/90 backdrop-blur-md py-4 shadow-sm" : "bg-transparent py-6"}`}>
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
           <div className="flex items-center gap-3 relative z-50">
-            <img src="/__mockup/images/logo.png" alt="LEO Digital Solution" className="h-10 w-auto" />
+            <img src="/__mockup/images/logo-icon.png" alt="LEO Digital Solution" className="h-10 w-auto" />
             <span className="font-['Syne'] font-bold text-xl tracking-tight uppercase">Leo Digital Solution</span>
           </div>
 
@@ -397,7 +397,7 @@ export function LandingPage() {
       <footer className="bg-white text-zinc-500 py-12 border-t border-zinc-200">
         <div className="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-4">
-            <img src="/__mockup/images/logo.png" alt="LEO" className="h-10 w-auto" />
+            <img src="/__mockup/images/logo-icon.png" alt="LEO" className="h-10 w-auto" />
             <span className="font-['Syne'] font-bold text-black uppercase tracking-wider">Leo Digital Solution</span>
           </div>
           <div className="text-sm text-zinc-600">
