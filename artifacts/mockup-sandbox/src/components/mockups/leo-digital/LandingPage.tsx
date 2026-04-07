@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion"
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { ArrowRight, ChevronRight, Menu, X, Globe, Smartphone, PenTool } from "lucide-react";
+import { ArrowRight, Menu, X, Globe, Smartphone, PenTool } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 50 },
@@ -206,10 +206,7 @@ export function LandingPage() {
                   <service.icon size={32} />
                 </div>
                 <h3 className="text-2xl font-bold font-['Syne'] uppercase mb-4">{service.title}</h3>
-                <p className="text-zinc-500 mb-12 flex-grow">{service.desc}</p>
-                <Button variant="ghost" className="p-0 hover:bg-transparent hover:text-[hsl(45,90%,50%)] uppercase tracking-widest text-xs font-bold">
-                  Learn More <ChevronRight className="w-4 h-4 ml-2" />
-                </Button>
+                <p className="text-zinc-500 flex-grow">{service.desc}</p>
               </motion.div>
             ))}
           </div>
@@ -229,9 +226,6 @@ export function LandingPage() {
                 Featured<br/>Projects
               </h2>
             </div>
-            <Button className="rounded-full bg-white text-black hover:bg-[hsl(140,70%,45%)] hover:text-white transition-colors px-8 h-12 uppercase tracking-wider text-xs font-bold">
-              View All Work
-            </Button>
           </div>
 
           <div className="flex flex-col gap-24">
@@ -348,16 +342,9 @@ export function LandingPage() {
             <img src="/__mockup/images/logo-transparent.png" alt="LEO" className="h-8 w-auto grayscale opacity-50 hover:grayscale-0 hover:opacity-100 transition-all duration-300" />
             <span className="font-['Syne'] font-bold text-white uppercase tracking-wider">Leo Digital Solution</span>
           </div>
-          
-          <div className="flex gap-8 text-sm uppercase tracking-widest font-bold">
-            <a href="#" className="hover:text-white transition-colors">Twitter</a>
-            <a href="#" className="hover:text-white transition-colors">LinkedIn</a>
-            <a href="#" className="hover:text-white transition-colors">Instagram</a>
-            <a href="#" className="hover:text-white transition-colors">Dribbble</a>
-          </div>
 
           <div className="text-sm">
-            © {new Date().getFullYear()} Leo Digital Solution.
+            © 2025 Leo Digital Solution.
           </div>
         </div>
       </footer>
