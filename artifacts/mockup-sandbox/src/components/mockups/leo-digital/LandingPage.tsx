@@ -25,7 +25,6 @@ export function LandingPage() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { scrollYProgress } = useScroll();
   const y = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
-  const opacity = useTransform(scrollYProgress, [0, 0.2], [1, 0]);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -99,13 +98,15 @@ export function LandingPage() {
 
       {/* Hero Section */}
       <section className="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden">
-        {/* Abstract Background Element */}
-        <motion.div 
-          className="absolute inset-0 z-0 opacity-20"
-          style={{ y, opacity }}
+        {/* Background image — parallax only, kept very subtle */}
+        <motion.div
+          className="absolute inset-0 z-0"
+          style={{ y }}
         >
-          <img src="/__mockup/images/hero-bg.png" alt="Abstract Tech" className="w-full h-full object-cover" />
+          <img src="/__mockup/images/hero-bg.png" alt="" className="w-full h-full object-cover opacity-[0.07]" />
         </motion.div>
+        {/* White overlay to guarantee text legibility */}
+        <div className="absolute inset-0 z-[1] bg-gradient-to-b from-white/95 via-white/80 to-white/60 pointer-events-none" />
 
         <div className="container mx-auto px-6 lg:px-12 relative z-10">
           <motion.div
