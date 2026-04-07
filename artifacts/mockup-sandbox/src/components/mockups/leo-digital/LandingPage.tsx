@@ -155,22 +155,6 @@ export function LandingPage() {
           </motion.div>
         </div>
 
-        {/* Scroll Indicator */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.5, duration: 1 }}
-          className="absolute bottom-12 left-6 lg:left-12 flex items-center gap-4 text-xs font-bold uppercase tracking-widest"
-        >
-          <div className="w-[1px] h-12 bg-black/20 overflow-hidden">
-            <motion.div
-              animate={{ y: ["-100%", "100%"] }}
-              transition={{ repeat: Infinity, duration: 1.5, ease: "linear" }}
-              className="w-full h-full bg-black"
-            />
-          </div>
-          <span className="origin-left rotate-[-90deg] translate-y-[-24px]">Scroll</span>
-        </motion.div>
       </section>
 
       {/* Partners Section */}
