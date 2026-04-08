@@ -25,3 +25,35 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Project: LEO Digital Solution
+
+### Architecture
+- **Frontend**: React + Vite + Tailwind CSS + Framer Motion (artifacts/leo-digital)
+- **API Server**: Express 5 + Nodemailer (artifacts/api-server)
+- **Design Sandbox**: Mockup preview server (artifacts/mockup-sandbox)
+- **Domain**: leodigitalsolution.com
+
+### Features
+- Bold Cuberto-inspired agency website with Syne/Inter typography
+- Color accents: red, blue, green, yellow from lion logo
+- Sections: Navbar, Hero, Partners Marquee, Services, Portfolio, Manifesto, Contact, Our Partners Grid, Footer
+- Contact form sends emails via Gmail SMTP to leo.soemoe1988@gmail.com
+- Portfolio showcases: CURI, The Mix By Su, The Mix Essential, ShweNote
+
+### SEO
+- Comprehensive meta tags (OG, Twitter Cards) in index.html
+- Structured data: Organization, WebSite, WebPage, LocalBusiness, Service schemas
+- robots.txt and sitemap.xml served as static files
+- Async font loading pattern for performance
+- Descriptive alt text on all images
+- Canonical URL set to leodigitalsolution.com
+
+### Version Control
+- GitHub repo: Leo-Aung-TheFounder/leo-digital-solution
+- Branches: main (development), staging (testing)
+
+### Secrets
+- GMAIL_APP_PASSWORD: Gmail app password for contact form email
+- GITHUB_PAT: GitHub Personal Access Token for repo operations
+- SESSION_SECRET: Session secret for API server

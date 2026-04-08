@@ -134,7 +134,7 @@ export function LandingPage() {
       {/* Hero Section */}
       <section className="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden">
         <motion.div className="absolute inset-0 z-0" style={{ y }}>
-          <img src="/images/hero-bg.png" alt="" className="w-full h-full object-cover opacity-[0.07]" />
+          <img src="/images/hero-bg.png" alt="LEO Digital Solution hero background" className="w-full h-full object-cover opacity-[0.07]" />
         </motion.div>
         <div className="absolute inset-0 z-[1] bg-gradient-to-b from-white/95 via-white/80 to-white/60 pointer-events-none" />
 
@@ -506,7 +506,7 @@ export function LandingPage() {
       <footer className="bg-black text-zinc-500 py-12 border-t border-zinc-900">
         <div className="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-4">
-            <img src="/images/logo-icon2.png" alt="LEO" className="h-10 w-auto" />
+            <img src="/images/logo-icon2.png" alt="LEO Digital Solution logo" className="h-10 w-auto" />
             <span className="font-['Syne'] font-bold text-white uppercase tracking-wider">Leo Digital Solution</span>
           </div>
           <div className="text-sm">© 2020 Leo Digital Solution.</div>
