@@ -393,14 +393,68 @@ export function LandingPage() {
         </div>
       </section>
 
+      {/* Our Partners Grid Section */}
+      <section id="our-partners" className="py-24 bg-white">
+        <div className="container mx-auto px-6 lg:px-12">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+            className="text-center mb-16"
+          >
+            <h2 className="font-['Syne'] text-4xl md:text-5xl font-bold tracking-tight text-black mb-4">
+              Our Partners
+            </h2>
+            <p className="text-zinc-500 text-lg max-w-md mx-auto">
+              Proud to work alongside innovative startups and brands making a real impact.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+            {[
+              { name: "CURI", sub: "Mobile App" },
+              { name: "The Mix By Su", sub: "E-commerce" },
+              { name: "The Mix Essential", sub: "Web & Mobile" },
+              { name: "ShweNote", sub: "Digital Platform" },
+            ].map((partner, i) => (
+              <motion.div
+                key={partner.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="flex flex-col items-center gap-4 group"
+              >
+                {/* Logo badge card */}
+                <div className="w-full aspect-square border border-zinc-200 rounded-xl flex items-center justify-center bg-zinc-50 group-hover:border-zinc-400 group-hover:bg-white transition-all duration-300 p-6 grayscale group-hover:grayscale-0">
+                  <div className="text-center">
+                    <div className="w-10 h-[2px] bg-zinc-300 mx-auto mb-3 group-hover:bg-black transition-colors duration-300" />
+                    <span className="font-['Syne'] font-extrabold text-sm md:text-base leading-tight text-zinc-700 group-hover:text-black transition-colors duration-300 uppercase tracking-wide">
+                      {partner.name}
+                    </span>
+                    <div className="w-10 h-[2px] bg-zinc-300 mx-auto mt-3 group-hover:bg-black transition-colors duration-300" />
+                  </div>
+                </div>
+                {/* Label */}
+                <div className="text-center">
+                  <p className="text-sm font-semibold text-zinc-700 font-['Syne']">{partner.name}</p>
+                  <p className="text-xs text-zinc-400 uppercase tracking-widest mt-0.5">{partner.sub}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
-      <footer className="bg-white text-zinc-500 py-12 border-t border-zinc-200">
+      <footer className="bg-black text-zinc-500 py-12 border-t border-zinc-900">
         <div className="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-4">
             <img src="/__mockup/images/logo-icon2.png" alt="LEO" className="h-10 w-auto" />
-            <span className="font-['Syne'] font-bold text-black uppercase tracking-wider">Leo Digital Solution</span>
+            <span className="font-['Syne'] font-bold text-white uppercase tracking-wider">Leo Digital Solution</span>
           </div>
-          <div className="text-sm text-zinc-600">
+          <div className="text-sm">
             © 2025 Leo Digital Solution.
           </div>
         </div>
