@@ -449,9 +449,6 @@ export function LandingPage() {
             <h2 className="font-['Syne'] text-4xl md:text-5xl font-bold tracking-tight text-black mb-4">
               Our Partners
             </h2>
-            <p className="text-zinc-500 text-lg max-w-md mx-auto">
-              Proud to work alongside innovative startups and brands making a real impact.
-            </p>
           </motion.div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
