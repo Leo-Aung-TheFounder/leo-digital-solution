@@ -413,10 +413,10 @@ export function LandingPage() {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
             {[
-              { name: "CURI", sub: "Mobile App" },
-              { name: "The Mix By Su", sub: "E-commerce" },
-              { name: "The Mix Essential", sub: "Web & Mobile" },
-              { name: "ShweNote", sub: "Digital Platform" },
+              { name: "CURI", sub: "Mobile App", img: "/__mockup/images/partner-curi.jpg", fit: "contain" },
+              { name: "The Mix By Su", sub: "E-commerce", img: "/__mockup/images/partner-themixbysu.png", fit: "contain" },
+              { name: "The Mix Essential", sub: "Web & Mobile", img: "/__mockup/images/partner-essential.webp", fit: "contain" },
+              { name: "ShweNote", sub: "Digital Platform", img: "/__mockup/images/partner-shewnote.webp", fit: "cover" },
             ].map((partner, i) => (
               <motion.div
                 key={partner.name}
@@ -426,15 +426,13 @@ export function LandingPage() {
                 transition={{ duration: 0.5, delay: i * 0.1 }}
                 className="flex flex-col items-center gap-4 group"
               >
-                {/* Logo badge card */}
-                <div className="w-full aspect-square border border-zinc-200 rounded-xl flex items-center justify-center bg-zinc-50 group-hover:border-zinc-400 group-hover:bg-white transition-all duration-300 p-6 grayscale group-hover:grayscale-0">
-                  <div className="text-center">
-                    <div className="w-10 h-[2px] bg-zinc-300 mx-auto mb-3 group-hover:bg-black transition-colors duration-300" />
-                    <span className="font-['Syne'] font-extrabold text-sm md:text-base leading-tight text-zinc-700 group-hover:text-black transition-colors duration-300 uppercase tracking-wide">
-                      {partner.name}
-                    </span>
-                    <div className="w-10 h-[2px] bg-zinc-300 mx-auto mt-3 group-hover:bg-black transition-colors duration-300" />
-                  </div>
+                {/* Logo card */}
+                <div className="w-full aspect-square border border-zinc-200 rounded-xl flex items-center justify-center bg-zinc-50 group-hover:border-zinc-300 group-hover:shadow-md transition-all duration-300 p-5 overflow-hidden grayscale group-hover:grayscale-0">
+                  <img
+                    src={partner.img}
+                    alt={partner.name}
+                    className={`w-full h-full object-${partner.fit} transition-transform duration-300 group-hover:scale-105`}
+                  />
                 </div>
                 {/* Label */}
                 <div className="text-center">
