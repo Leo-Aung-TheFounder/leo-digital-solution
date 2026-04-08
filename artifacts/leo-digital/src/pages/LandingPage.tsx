@@ -228,7 +228,7 @@ export function LandingPage() {
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-100px" }}
+            viewport={{ once: true, amount: 0.1 }}
             transition={{ duration: 0.8 }}
             className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8"
           >
@@ -271,7 +271,7 @@ export function LandingPage() {
                 key={service.title}
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-50px" }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ duration: 0.6, delay: i * 0.1 }}
                 className="group p-8 bg-white border border-zinc-100 hover:border-black transition-colors duration-300 flex flex-col items-start"
               >
@@ -311,7 +311,7 @@ export function LandingPage() {
                 key={project.name}
                 initial={{ opacity: 0, y: 100 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
+                viewport={{ once: true, amount: 0.05 }}
                 transition={{ duration: 0.8 }}
                 className="group cursor-pointer"
               >
@@ -343,7 +343,7 @@ export function LandingPage() {
           <motion.div
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
-            viewport={{ once: true, margin: "-200px" }}
+            viewport={{ once: true, amount: 0.1 }}
             className="max-w-4xl mx-auto text-center"
           >
             <div className="text-[hsl(45,90%,50%)] font-bold text-sm uppercase tracking-widest mb-12 flex items-center justify-center gap-4">
