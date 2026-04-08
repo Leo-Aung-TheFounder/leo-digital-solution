@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://leodigitalsolution.com/sitemap.xml
+Sitemap: https://www.leodigitalsolution.com/sitemap.xml
