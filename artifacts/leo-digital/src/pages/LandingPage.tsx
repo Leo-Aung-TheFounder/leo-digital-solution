@@ -131,7 +131,7 @@ export function LandingPage() {
               </motion.div>
             </div>
 
-            <h1 className="font-['Syne'] font-extrabold text-[12vw] leading-[0.85] tracking-tighter uppercase mb-8">
+            <h1 className="font-['Syne'] font-extrabold text-[8vw] leading-[0.88] tracking-tighter uppercase mb-8">
               <div className="overflow-hidden">
                 <motion.span variants={fadeUp} className="block text-black hover:text-[hsl(220,80%,50%)] transition-colors duration-500">We Build</motion.span>
               </div>
@@ -144,7 +144,7 @@ export function LandingPage() {
             </h1>
 
             <motion.div variants={fadeUp} className="flex flex-col md:flex-row items-start md:items-center gap-8 mt-12">
-              <p className="text-xl md:text-2xl font-medium max-w-2xl text-zinc-600 leading-snug">
+              <p className="text-base md:text-lg font-medium max-w-2xl text-zinc-600 leading-snug">
                 LEO DIGITAL SOLUTION is your strategic technology partner — delivering cutting-edge web platforms, mobile applications, and AI-powered products that transform businesses worldwide.
               </p>
             </motion.div>
@@ -218,7 +218,7 @@ export function LandingPage() {
                 <span className="w-8 h-[2px] bg-[hsl(220,80%,50%)]"></span>
                 What We Do
               </div>
-              <h2 className="font-['Syne'] text-5xl md:text-7xl font-bold uppercase tracking-tighter leading-none">
+              <h2 className="font-['Syne'] text-4xl md:text-5xl lg:text-6xl font-bold uppercase tracking-tighter leading-none">
                 Services Built<br/>for the Future
               </h2>
             </div>
@@ -276,7 +276,7 @@ export function LandingPage() {
                 <span className="w-8 h-[2px] bg-[hsl(140,70%,45%)]"></span>
                 Selected Work
               </div>
-              <h2 className="font-['Syne'] text-5xl md:text-8xl font-bold uppercase tracking-tighter leading-none">
+              <h2 className="font-['Syne'] text-4xl md:text-6xl font-bold uppercase tracking-tighter leading-none">
                 Featured<br/>Projects
               </h2>
             </div>
@@ -306,7 +306,7 @@ export function LandingPage() {
                   </motion.div>
                 </div>
                 <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-zinc-800 pb-8">
-                  <h3 className={`font-['Syne'] text-4xl md:text-6xl font-bold uppercase tracking-tighter transition-colors duration-300 ${project.color}`}>
+                  <h3 className={`font-['Syne'] text-2xl md:text-4xl font-bold uppercase tracking-tighter transition-colors duration-300 ${project.color}`}>
                     {project.name}
                   </h3>
                   <div className="text-zinc-500 font-medium uppercase tracking-widest text-sm">
@@ -334,11 +334,11 @@ export function LandingPage() {
               <span className="w-8 h-[2px] bg-[hsl(45,90%,50%)]"></span>
             </div>
 
-            <h2 className="font-['Syne'] text-4xl md:text-7xl font-bold uppercase tracking-tighter leading-[1.1] mb-12">
+            <h2 className="font-['Syne'] text-3xl md:text-4xl lg:text-5xl font-bold uppercase tracking-tighter leading-[1.15] mb-12">
               We believe in the power of <span className="text-[hsl(0,84%,60%)]">bold ideas</span> executed with <span className="text-[hsl(220,80%,50%)]">ruthless precision</span>.
             </h2>
 
-            <div className="text-xl md:text-2xl text-zinc-600 font-medium max-w-3xl mx-auto leading-relaxed space-y-6">
+            <div className="text-base md:text-lg text-zinc-600 font-medium max-w-3xl mx-auto leading-relaxed space-y-6">
               <p>
                 LEO DIGITAL SOLUTION was founded with a singular mission: to bridge the gap between visionary ideas and powerful digital realities. Like the lion — bold, strategic, and unstoppable — we approach every project with fierce dedication.
               </p>
@@ -355,10 +355,10 @@ export function LandingPage() {
         <div className="container mx-auto px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
             <div>
-              <h2 className="font-['Syne'] text-6xl md:text-8xl font-bold uppercase tracking-tighter leading-none mb-8">
+              <h2 className="font-['Syne'] text-5xl md:text-7xl font-bold uppercase tracking-tighter leading-none mb-8">
                 Let's<br/>Talk
               </h2>
-              <p className="text-xl text-zinc-400 mb-12 max-w-md">
+              <p className="text-base text-zinc-400 mb-12 max-w-md">
                 Ready to push boundaries? Tell us about your project and let's build something extraordinary together.
               </p>
 
