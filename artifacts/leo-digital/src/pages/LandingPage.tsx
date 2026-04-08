@@ -36,11 +36,35 @@ export function LandingPage() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setFormSubmitted(true);
-    setTimeout(() => setFormSubmitted(false), 4000);
-    setFormData({ name: "", email: "", message: "" });
+    setIsSubmitting(true);
+    setSubmitError("");
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || "Failed to send message");
+      }
+
+      setFormSubmitted(true);
+      setTimeout(() => setFormSubmitted(false), 4000);
+      setFormData({ name: "", email: "", message: "" });
+    } catch (err) {
+      setSubmitError(err instanceof Error ? err.message : "Something went wrong. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -416,11 +440,15 @@ export function LandingPage() {
                       placeholder="Tell us about your goals..."
                     />
                   </div>
+                  {submitError && (
+                    <p className="text-[hsl(0,84%,60%)] text-sm mt-2">{submitError}</p>
+                  )}
                   <button
                     type="submit"
-                    className="w-full bg-white text-black hover:bg-[hsl(45,90%,50%)] h-16 text-lg font-bold uppercase tracking-widest mt-8 transition-colors duration-300"
+                    disabled={isSubmitting}
+                    className="w-full bg-white text-black hover:bg-[hsl(45,90%,50%)] h-16 text-lg font-bold uppercase tracking-widest mt-8 transition-colors duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
                   >
-                    Send Message
+                    {isSubmitting ? "Sending..." : "Send Message"}
                   </button>
                 </form>
               )}
