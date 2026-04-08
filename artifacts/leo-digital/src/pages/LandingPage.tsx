@@ -45,7 +45,6 @@ export function LandingPage() {
 
   return (
     <div className="bg-white text-black min-h-screen overflow-hidden selection:bg-[hsl(220,80%,50%)] selection:text-white font-sans">
-
       {/* Navbar */}
       <header className={`fixed top-0 w-full z-50 transition-all duration-500 ${isScrolled ? "bg-white/90 backdrop-blur-md py-4 shadow-sm" : "bg-transparent py-6"}`}>
         <div className="container mx-auto px-6 lg:px-12 flex justify-between items-center">
@@ -80,7 +79,6 @@ export function LandingPage() {
           </button>
         </div>
       </header>
-
       {/* Mobile Menu */}
       <AnimatePresence>
         {isMobileMenuOpen && (
@@ -109,7 +107,6 @@ export function LandingPage() {
           </motion.div>
         )}
       </AnimatePresence>
-
       {/* Hero Section */}
       <section className="relative min-h-[100dvh] flex items-center pt-20 overflow-hidden">
         <motion.div className="absolute inset-0 z-0" style={{ y }}>
@@ -161,7 +158,6 @@ export function LandingPage() {
           </motion.div>
         </div>
       </section>
-
       {/* Partners Marquee Section */}
       <section id="partners" className="py-20 bg-white border-y border-zinc-100 overflow-hidden">
         <div className="container mx-auto px-6 lg:px-12 mb-12">
@@ -202,7 +198,6 @@ export function LandingPage() {
           </motion.div>
         </div>
       </section>
-
       {/* Services Section */}
       <section id="expertise" className="py-32 bg-zinc-50 relative">
         <div className="container mx-auto px-6 lg:px-12">
@@ -266,7 +261,6 @@ export function LandingPage() {
           </div>
         </div>
       </section>
-
       {/* Portfolio Section */}
       <section id="work" className="py-32 bg-black text-white selection:bg-[hsl(0,84%,60%)]">
         <div className="container mx-auto px-6 lg:px-12">
@@ -319,7 +313,6 @@ export function LandingPage() {
           </div>
         </div>
       </section>
-
       {/* About / Manifesto Section */}
       <section id="agency" className="py-32 md:py-48 relative overflow-hidden">
         <div className="container mx-auto px-6 lg:px-12">
@@ -350,7 +343,6 @@ export function LandingPage() {
           </motion.div>
         </div>
       </section>
-
       {/* Contact Section */}
       <section id="contact" className="py-32 bg-black text-white relative">
         <div className="container mx-auto px-6 lg:px-12">
@@ -436,7 +428,6 @@ export function LandingPage() {
           </div>
         </div>
       </section>
-
       {/* Our Partners Grid Section */}
       <section id="our-partners" className="py-24 bg-white">
         <div className="container mx-auto px-6 lg:px-12">
@@ -483,7 +474,6 @@ export function LandingPage() {
           </div>
         </div>
       </section>
-
       {/* Footer */}
       <footer className="bg-black text-zinc-500 py-12 border-t border-zinc-900">
         <div className="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
@@ -491,12 +481,9 @@ export function LandingPage() {
             <img src="/images/logo-icon2.png" alt="LEO" className="h-10 w-auto" />
             <span className="font-['Syne'] font-bold text-white uppercase tracking-wider">Leo Digital Solution</span>
           </div>
-          <div className="text-sm">
-            © 2025 Leo Digital Solution.
-          </div>
+          <div className="text-sm">© 2020 Leo Digital Solution.</div>
         </div>
       </footer>
-
     </div>
   );
 }
