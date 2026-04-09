@@ -302,10 +302,10 @@ export function LandingPage() {
 
           <div className="flex flex-col gap-24">
             {[
-              { name: "CURI", cat: "Mobile App / UI Design / Mobile Dev", img: "/images/portfolio-curi.png", color: "hover:text-[hsl(220,80%,50%)]" },
-              { name: "The Mix By Su", cat: "Ecommerce / Web Dev", img: "/images/portfolio-themixbysu.png", color: "hover:text-[hsl(0,84%,60%)]" },
-              { name: "The Mix Essential", cat: "Ecommerce / UI Design / Web Dev / Mobile Dev", img: "/images/portfolio-themixessential.png", color: "hover:text-[hsl(45,90%,50%)]" },
-              { name: "ShweNote", cat: "Mobile App / UI Design / Mobile Dev", img: "/images/portfolio-shwenote.png", color: "hover:text-[hsl(140,70%,45%)]" },
+              { name: "CURI", cat: "Mobile App / UI Design / Mobile Dev", img: "@assets/IMG_0338_1775753710422.JPG", color: "hover:text-[hsl(220,80%,50%)]" },
+              { name: "The Mix By Su", cat: "Ecommerce / Web Dev", img: "@assets/portfolio_themixbysu_1775753710423.png", color: "hover:text-[hsl(0,84%,60%)]" },
+              { name: "The Mix Essential", cat: "Ecommerce / UI Design / Web Dev / Mobile Dev", img: "@assets/portfolio_themixessential_1775753710423.png", color: "hover:text-[hsl(45,90%,50%)]" },
+              { name: "ShweNote", cat: "Mobile App / UI Design / Mobile Dev", img: "@assets/shwenote-mockup_1775753710423.jpg", color: "hover:text-[hsl(140,70%,45%)]" },
             ].map((project, i) => (
               <motion.div
                 key={project.name}
