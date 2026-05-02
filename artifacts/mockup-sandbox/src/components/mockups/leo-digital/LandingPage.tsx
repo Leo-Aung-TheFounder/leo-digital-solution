@@ -7,7 +7,7 @@ import { ArrowRight, Menu, X, Globe, Smartphone, PenTool } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 50 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] as const } }
 };
 
 const staggerContainer = {
@@ -78,7 +78,7 @@ export function LandingPage() {
             initial={{ opacity: 0, clipPath: "circle(0% at top right)" }}
             animate={{ opacity: 1, clipPath: "circle(150% at top right)" }}
             exit={{ opacity: 0, clipPath: "circle(0% at top right)" }}
-            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] as const }}
             className="fixed inset-0 bg-black text-white z-40 flex flex-col justify-center items-center"
           >
             <nav className="flex flex-col items-center gap-8 text-4xl font-['Syne'] font-bold uppercase">
